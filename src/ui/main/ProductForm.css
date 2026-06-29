@@ -1,0 +1,56 @@
+#product-form-container {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+#product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#product-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.9em;
+    color: var(--rp-subtle);
+}
+
+#product-form input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    background: var(--rp-overlay);
+    color: var(--text);
+    font-size: 0.95em;
+    box-shadow: var(--shadow);
+    outline: none;
+    transition: background 0.15s ease;
+}
+
+#product-form input:focus {
+    background: var(--rp-highlight-med);
+}
+
+#product-form-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+#product-delete-btn {
+    background: var(--rp-love);
+    color: var(--text);
+}
+
+#product-form-error {
+    color: var(--rp-love);
+    font-size: 0.9em;
+}
+
+#product-form-loading,
+#product-delete-confirm {
+    color: var(--rp-subtle);
+}

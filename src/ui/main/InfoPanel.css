@@ -1,0 +1,29 @@
+.info-panel {
+    /* Layout */
+    max-width: 65%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-toggle {
+    /* Layout */
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.info-toggle button.active {
+    /* Style */
+    background: var(--rp-iris);
+    color: var(--rp-base);
+    border-color: var(--rp-iris);
+}
+
+.info-chart {
+    /* Style */
+    background: var(--rp-overlay);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 24px;
+}

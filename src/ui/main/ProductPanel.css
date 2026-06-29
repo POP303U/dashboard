@@ -1,0 +1,119 @@
+#product-list, #product-list-header {
+    transition: background 0.15s;
+}
+
+#product-search-bar {
+    display: flex;
+    gap: 12px;
+    max-width: 63.2%;
+    margin: 0 auto 16px;
+}
+
+#product-search-name,
+#product-search-pid {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    background: var(--rp-overlay);
+    color: var(--text);
+    font-size: 0.95em;
+    box-shadow: var(--shadow);
+    outline: none;
+    transition: background 0.15s ease;
+}
+
+#product-search-pid {
+    flex: 0 0 130px;
+}
+
+#product-search-name:focus,
+#product-search-pid:focus {
+    background: var(--rp-highlight-med);
+}
+
+#product-list-header {
+    display: grid;
+    list-style: none;
+    grid-template-columns: 3fr 1fr 2fr 1fr auto;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 1.1em;
+    max-width: 65%;
+    margin: 0 auto 8px;
+    padding: 10px 16px;
+
+    border-radius: 12px;
+    background: var(--rp-highlight-med);
+    box-shadow: var(--shadow);
+    transition: background 0.15s ease;
+}
+
+#product-list {
+    display: grid;
+    list-style: none;
+    grid-template-columns: 3fr 1fr 2fr 1fr auto;
+    align-items: center;
+    gap: 8px;
+    max-width: 65%;
+    margin: 0 auto 8px;
+    padding: 10px 16px;
+
+    border-radius: 12px;
+    background: var(--rp-overlay);
+    box-shadow: var(--shadow);
+    transition: background 0.15s ease;
+}
+
+#product-list:hover {
+    background: var(--rp-highlight-med);
+    cursor: pointer;
+}
+
+#product-list-title {
+    font-weight: 500;
+}
+
+#product-list-price {
+    font-size: 0.85em;
+    color: var(--text);
+    text-align: center;
+    background: var(--rp-highlight-med);
+    border-radius: 21px;
+    padding: 2px 10px;
+    justify-self: center;
+}
+
+#product-list-category {
+    font-size: 0.9em;
+    color: var(--rp-subtle);
+}
+
+#product-list-stock {
+    font-size: 0.85em;
+    text-align: center;
+    justify-self: center;
+}
+
+#product-list-container {
+    position: relative;
+}
+
+#product-not-found {
+    text-align: center;
+    color: var(--rp-subtle);
+    margin-top: 2em;
+}
+
+#product-list-actions {
+    display: flex;
+    gap: 6px;
+    justify-self: end;
+}
+
+#load-more-btn {
+    position: absolute;
+    bottom: 1em;
+    right: 2em;
+}

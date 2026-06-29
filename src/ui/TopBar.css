@@ -1,0 +1,51 @@
+#header {
+  /* Layout */
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  /* Styling */
+  background: var(--rp-overlay);
+  color: var(--rp-text);
+  font-family: var(--heading);
+  box-shadow: var(--shadow);
+
+}
+
+#header p {
+  /* Layout */
+  letter-spacing: 0.5px;
+  margin: 0;
+  padding-right: 15px; /* Give header text space */
+
+  /* Styling */
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--rp-text);
+}
+
+#header-btn-users, #header-btn-info, #header-btn-product {
+  /* had to fix this because Link renders an <a> tag */
+  text-decoration: none; 
+  padding: 2px 14px;
+  border-radius: 21px;
+  border: 1px solid var(--rp-highlight-med);
+  font-family: var(--sans);
+  font-size: 0.75em;
+  cursor: pointer;
+  transition: background 0.15s;
+
+  /* Styling */
+  background: var(--rp-overlay);
+  color: var(--rp-text);
+  box-shadow: var(--shadow);
+}
+
+#header-btn-users:hover, #header-btn-info:hover, #header-btn-product:hover {
+    background: var(--rp-highlight-med);
+}
+
+#header-btn-users.active, #header-btn-info.active, #header-btn-product.active {
+    background: var(--rp-highlight-high);
+}
